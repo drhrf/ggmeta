@@ -52,7 +52,7 @@ ggplot(fortify(m), aes(x = estimate, y = studlab)) +
   geom_point()
 }
 #> Loading required package: metabook
-#> Loading 'meta' package (version 8.5-0).
+#> Loading 'meta' package (version 9.0-0).
 #> Type 'help(meta)' for a brief overview.
 
 # }
