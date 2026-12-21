@@ -1,10 +1,23 @@
 citHeader("To cite ggmeta in publications use:")
 
 bibentry(
+  bibtype = "Article",
+  title   = "ggmeta: Publication-Quality Plots for Meta-Analysis with ggplot2",
+  author  = c(person(given = "Hercules R.", family = "Freitas"),
+              person(given = "M. C.", family = "Salgado-Ramos")),
+  journal = "Standards",
+  year    = "2026",
+  volume  = "6",
+  number  = "4",
+  pages   = "42",
+  doi     = "10.3390/standards6040042"
+)
+
+bibentry(
   bibtype = "Manual",
   title   = "ggmeta: Publication-Quality Forest and Funnel Plots with 'ggplot2'",
   author  = c(person(given = "Hercules R.", family = "Freitas")),
   year    = "2026",
-  note    = "R package version 0.1.0",
+  note    = "R package version 0.1.1",
   url     = "https://github.com/drhrf/ggmeta"
 )
