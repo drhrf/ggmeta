@@ -184,3 +184,11 @@ ggforest(m) +
 - [`vignette("from-meta-forest")`](https://drhrf.github.io/ggmeta/articles/from-meta-forest.md)
   — coming from
   [`meta::forest()`](https://wviechtb.github.io/metafor/reference/forest.html).
+
+## Citation
+
+If you use ggmeta in a publication, please cite:
+
+> Freitas, H. R., & Salgado-Ramos, M. C. (2026). ggmeta:
+> Publication-Quality Plots for Meta-Analysis with ggplot2. *Standards*,
+> *6*(4), 42. <https://doi.org/10.3390/standards6040042>
