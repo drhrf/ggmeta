@@ -170,3 +170,12 @@ ggforest(m) +
 - `vignette("customising")` — restyle every element of a forest or
   funnel plot.
 - `vignette("from-meta-forest")` — coming from `meta::forest()`.
+
+## Citation
+
+If you use ggmeta in a publication, please cite:
+
+> Freitas, H. R., & Salgado-Ramos, M. C. (2026). ggmeta: Publication-Quality
+> Plots for Meta-Analysis with ggplot2. *Standards*, *6*(4), 42.
+> <https://doi.org/10.3390/standards6040042>
+
